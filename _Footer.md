@@ -1,1 +1,1 @@
-Copyright© LionIndustries 2016
+Copyright© 2016 LionIndustries 
