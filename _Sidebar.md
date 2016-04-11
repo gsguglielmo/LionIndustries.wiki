@@ -1,3 +1,2 @@
-# C
-## Razredi
+### Razredi - C
 * [Machine.h](Machine)
